@@ -46,7 +46,7 @@
   },
   "devDependencies": {
     "@astrojs/solid-js": "7.1.2",
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@gameroman/config": "0.3.0",
     "@tailwindcss/vite": "4.3.5",
     "@types/bun": "1.5.0",
